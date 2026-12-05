@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#111214"/>
+  <radialGradient id="gLumora" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 350) scale(340)">
+    <stop offset="0" stop-color="#f5d0a9" stop-opacity="0.34"/>
+    <stop offset="1" stop-color="#111214" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1200" height="750" fill="url(#gLumora)"/>
+  <rect x="84" y="88" width="1032" height="574" rx="22" fill="#17181b" stroke="#383638" stroke-width="2"/>
+  <text x="140" y="240" font-family="monospace" font-size="16" letter-spacing="4" fill="#c47752">05 · SMART LIGHTING · PRODUCT LAUNCH</text>
+  <text x="140" y="340" font-family="Georgia, serif" font-weight="600" font-size="88" fill="#f4f0ea">LUMORA</text>
+  <text x="140" y="405" font-family="system-ui, sans-serif" font-size="22" fill="#a6a6a6">Borosilicate craft, photonic specs &amp; Lenis scroll inertia</text>
+  <g transform="translate(800 185)">
+    <circle cx="90" cy="140" r="88" fill="#26221c" stroke="#e7b99b" stroke-width="2.5"/>
+    <path d="M58 214h64v58c0 12-10 22-22 22h-20c-12 0-22-10-22-22v-58Z" fill="#2c2d31" stroke="#c47752" stroke-width="2"/>
+    <path d="M90 95v75M70 125h40" stroke="#f5d0a9" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#121316"/>
+  <radialGradient id="gVanta" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(680 375) scale(460 320)">
+    <stop offset="0" stop-color="#c47752" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#121316" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1200" height="750" fill="url(#gVanta)"/>
+  <g stroke="#2a2b2f" stroke-width="1">
+    <path d="M0 150h1200M0 300h1200M0 450h1200M0 600h1200"/>
+    <path d="M240 0v750M480 0v750M720 0v750M960 0v750"/>
+  </g>
+  <rect x="84" y="88" width="1032" height="574" rx="22" fill="#18191d" stroke="#383638" stroke-width="2"/>
+  <circle cx="122" cy="126" r="6" fill="#c47752"/>
+  <circle cx="144" cy="126" r="6" fill="#4a474a"/>
+  <circle cx="166" cy="126" r="6" fill="#4a474a"/>
+  <text x="140" y="245" font-family="monospace" font-size="16" letter-spacing="4" fill="#c47752">01 · FOOTWEAR E-COMMERCE · 360° STUDY</text>
+  <text x="140" y="345" font-family="Georgia, serif" font-weight="600" font-size="92" fill="#f4f0ea">VANTA</text>
+  <text x="140" y="405" font-family="system-ui, sans-serif" font-size="22" fill="#a6a6a6">240-frame sneaker inspection &amp; interactive cart flow</text>
+  <g transform="translate(650 220)">
+    <ellipse cx="210" cy="240" rx="190" ry="26" fill="#0b0c0e"/>
+    <path d="M35 190c42-4 74-52 108-78 24-18 52-18 76-2 36 24 88 46 154 50 18 1 28 18 22 36-8 24-42 32-116 32H66c-28 0-42-20-31-38Z" fill="#222326" stroke="#e7b99b" stroke-width="3"/>
+    <path d="M62 204h310" stroke="#c47752" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="210" cy="160" r="158" stroke="#c47752" stroke-opacity="0.35" stroke-dasharray="8 8"/>
+  </g>
+  <rect x="140" y="472" width="176" height="44" rx="22" fill="#9c5332"/>
+  <text x="228" y="500" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="15" fill="#f4f0ea">EXPLORE 360°</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#131211"/>
+  <rect x="84" y="88" width="1032" height="574" rx="22" fill="#1b1917" stroke="#c47752" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="600" y="210" text-anchor="middle" font-family="monospace" font-size="16" letter-spacing="5" fill="#c47752">AURUI · HERO FRAME · 240-FRAME SEQUENCE</text>
+  <text x="600" y="345" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="96" fill="#f4f0ea">Spatial Craft</text>
+  <text x="600" y="415" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#bdb5ac">Warm neutral materiality tailored for residential interiors</text>
+  <rect x="330" y="490" width="540" height="70" rx="35" fill="#262320" stroke="#4a433c"/>
+  <circle cx="378" cy="525" r="14" fill="#c47752"/>
+  <text x="412" y="531" font-family="monospace" font-size="15" fill="#f4f0ea">GSAP ScrollTrigger · Frame 001 -> 240</text>
+</svg>

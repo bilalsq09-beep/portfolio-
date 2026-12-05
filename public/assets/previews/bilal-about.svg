@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="bgAbout" x1="0" y1="0" x2="800" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1b1c1f"/>
+      <stop offset="1" stop-color="#101113"/>
+    </linearGradient>
+    <radialGradient id="glowAbout" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 380) rotate(90) scale(340)">
+      <stop offset="0" stop-color="#c47752" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#c47752" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="960" fill="url(#bgAbout)"/>
+  <rect width="800" height="960" fill="url(#glowAbout)"/>
+  <g stroke="#383638" stroke-opacity="0.55" stroke-width="1">
+    <path d="M160 0v960M320 0v960M480 0v960M640 0v960"/>
+    <path d="M0 160h800M0 320h800M0 480h800M0 640h800M0 800h800"/>
+  </g>
+  <rect x="64" y="64" width="672" height="832" rx="20" stroke="#4a474a" stroke-width="1.5"/>
+  <circle cx="400" cy="390" r="168" fill="#17181b" stroke="#c47752" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="400" cy="390" r="142" stroke="#e7b99b" stroke-opacity="0.2" stroke-dasharray="6 8"/>
+  <text x="400" y="422" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="112" fill="#e7b99b">BK</text>
+  <text x="400" y="620" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="24" letter-spacing="6" fill="#f4f0ea">BILAL KHAN</text>
+  <text x="400" y="660" text-anchor="middle" font-family="monospace" font-size="15" letter-spacing="2" fill="#c47752">FRONTEND &amp; PHP / MYSQL DEVELOPER</text>
+  <rect x="190" y="718" width="420" height="1" fill="#383638"/>
+  <text x="400" y="762" text-anchor="middle" font-family="monospace" font-size="14" fill="#a6a6a6">APTECH ACCP · PAKISTAN</text>
+</svg>
